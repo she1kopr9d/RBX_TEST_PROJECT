@@ -1,0 +1,66 @@
+{
+  "name": "rbx-project",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Packages": {
+        "$path": "Packages"
+      },
+      "Models": {
+        "$path": "src/ReplicatedStorage/Models.lua"
+      },
+      "ClickerData": {
+        "$path": "src/ReplicatedStorage/ClickerData.lua"
+      },
+      "PlayerDataManager": {
+        "$path": "src/ReplicatedStorage/PlayerDataManager.lua"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Server": {
+        "$path": "src/Server"
+      },
+      "ClickerServer": {
+        "$path": "src/Server/ClickerServer.server.lua"
+      },
+      "ModelCreator": {
+        "$path": "src/ReplicatedStorage/ModelCreator.server.lua"
+      },
+      "ModelDisplay": {
+        "$path": "src/Server/ModelDisplay.server.lua"
+      },
+      "MapBuilder": {
+        "$path": "src/Server/MapBuilder.server.lua"
+      },
+      "PlayerSpawner": {
+        "$path": "src/Server/PlayerSpawner.server.lua"
+      },
+      "TestScript": {
+        "$path": "src/Server/TestScript.server.lua"
+      },
+      "ForceBalance": {
+        "$path": "src/Server/ForceBalance.server.lua"
+      },
+      "DebugCommands": {
+        "$path": "src/Server/DebugCommands.server.lua"
+      },
+      "InitialBalance": {
+        "$path": "src/Server/InitialBalance.server.lua"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Client": {
+          "$path": "src/Client"
+        },
+        "ClickerClient": {
+          "$path": "src/Client/ClickerClient.client.lua"
+        }
+      }
+    }
+  }
+}

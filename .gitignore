@@ -1,0 +1,14 @@
+# Rojo
+/build/
+/*.rbxlx
+/*.rbxl
+
+# Luau
+*.lua~
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
